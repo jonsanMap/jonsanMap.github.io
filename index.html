@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人自我介紹 | 我的作品集</title>
+    <!-- 引入 Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 圖示庫 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans">
+
+    <!-- 導覽列 (Navbar) -->
+    <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-wider text-indigo-600">YourName.</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="hover:text-indigo-600 transition">關於我</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">專業技能</a>
+                <a href="#projects" class="hover:text-indigo-600 transition">精選作品</a>
+                <a href="#experience" class="hover:text-indigo-600 transition">經歷</a>
+                <a href="#contact" class="hover:text-indigo-600 transition">聯絡我</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. 主視覺區 (Hero Section) -->
+    <section class="min-h-screen flex items-center justify-center pt-20 pb-12 px-6">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-indigo-600 font-semibold tracking-wide uppercase">Hello, I'm</span>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mt-2 mb-4 leading-tight">
+                    你的名字 <br><span class="text-indigo-600">職稱 / 專業領域</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    專注於打造高品質、高使用者體驗的解決方案。熱衷於將複雜的問題轉化為簡單美觀的設計與程式碼。
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="px-6 py-3 bg-indigo-600 text-white font-medium rounded-lg shadow-md hover:bg-indigo-700 transition">
+                        查看作品集
+                    </a>
+                    <a href="#contact" class="px-6 py-3 border border-gray-300 font-medium rounded-lg hover:bg-gray-100 transition">
+                        聯絡我
+                    </a>
+                </div>
+            </div>
+            <!-- 個人頭像 / 形象照 placeholder -->
+            <div class="flex justify-center">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-indigo-100 border-4 border-indigo-600/20 shadow-xl overflow-hidden flex items-center justify-center text-indigo-400">
+                    <i class="fa-solid fa-user text-8xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 關於我 (About Me) -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">關於我</h2>
+            <div class="w-16 h-1 bg-indigo-600 mx-auto mb-8 rounded"></div>
+            <p class="text-gray-600 text-lg leading-relaxed mb-12">
+                我擁有 X 年的相關領域經驗，擅長跨跨領域溝通與專案執行。無論是從零到一打造新產品，或是優化現有流程，我都充滿熱情。課餘時間我也熱愛閱讀、攝影與探索新新技術。
+            </p>
+            <!-- 數據統計 -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm">
+                    <div class="text-3xl font-bold text-indigo-600 mb-1">3+</div>
+                    <div class="text-sm text-gray-500">業界經驗 (年)</div>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm">
+                    <div class="text-3xl font-bold text-indigo-600 mb-1">20+</div>
+                    <div class="text-sm text-gray-500">完成專案</div>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl shadow-sm col-span-2 md:col-span-1">
+                    <div class="text-3xl font-bold text-indigo-600 mb-1">100%</div>
+                    <div class="text-sm text-gray-500">準時交付率</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 核心技能 (Skills) -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">專業技能</h2>
+            <div class="w-16 h-1 bg-indigo-600 mx-auto mb-12 rounded"></div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 技能 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">前端開發</h3>
+                    <p class="text-gray-600 text-sm mb-4">打造順暢、美觀且具響應式的用戶介面。</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">HTML / CSS</span>
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">JavaScript</span>
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <!-- 技能 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-pen-ruler"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">UI/UX 設計</h3>
+                    <p class="text-gray-600 text-sm mb-4">重視使用者體驗與品牌傳達的介面設計。</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Figma</span>
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Wireframing</span>
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Prototyping</span>
+                    </div>
+                </div>
+
+                <!-- 技能 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">專案管理</h3>
+                    <p class="text-gray-600 text-sm mb-4">掌控專案時程、溝通協調與品質測試。</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Agile/Scrum</span>
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Notion</span>
+                        <span class="px-3 py-1 bg-gray-100 text-xs font-medium rounded-full text-gray-600">Git / GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 精選作品集 (Projects) -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">精選作品</h2>
+            <div class="w-16 h-1 bg-indigo-600 mx-auto mb-12 rounded"></div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 作品卡片 1 -->
+                <div class="border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center text-gray-400">
+                        <i class="fa-regular fa-image text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">專案名稱 A</h3>
+                        <p class="text-gray-600 text-sm mb-4">專案簡述：這是一個協助企業解決流程問題的響應式網頁系統。</p>
+                        <a href="#" class="inline-flex items-center text-indigo-600 font-medium hover:underline">
+                            查看專案細節 <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 作品卡片 2 -->
+                <div class="border border-gray-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center text-gray-400">
+                        <i class="fa-regular fa-image text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">專案名稱 B</h3>
+                        <p class="text-gray-600 text-sm mb-4">專案簡述：專門為特定社群打造的互動平台，顯著提升用戶參與度。</p>
+                        <a href="#" class="inline-flex items-center text-indigo-600 font-medium hover:underline">
+                            查看專案細節 <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 經歷 (Experience) -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">工作經歷</h2>
+            <div class="w-16 h-1 bg-indigo-600 mx-auto mb-12 rounded"></div>
+
+            <div class="space-y-8 relative before:absolute before:inset-0 before:left-4 md:before:left-1/2 before:-ml-px before:w-0.5 before:bg-gray-200">
+                <!-- 經歷 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-600 text-white shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fa-solid fa-briefcase text-xs"></i>
+                    </div>
+                    <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] bg-white p-6 rounded-xl shadow-sm">
+                        <span class="text-xs text-indigo-600 font-semibold">2022 - 現今</span>
+                        <h3 class="text-lg font-bold mt-1">資深 [職稱]</h3>
+                        <p class="text-sm text-gray-500 mb-2">XX 科技有限公司</p>
+                        <p class="text-sm text-gray-600">主導前端系統開發與架構設計，優化團隊工作流程並提升頁面載入速度 30%。</p>
+                    </div>
+                </div>
+
+                <!-- 經歷 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-600 text-white shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fa-solid fa-briefcase text-xs"></i>
+                    </div>
+                    <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-2.5rem)] bg-white p-6 rounded-xl shadow-sm">
+                        <span class="text-xs text-indigo-600 font-semibold">2020 - 2022</span>
+                        <h3 class="text-lg font-bold mt-1">[職稱]</h3>
+                        <p class="text-sm text-gray-500 mb-2">YY 創新設計工作室</p>
+                        <p class="text-sm text-gray-600">負責多個客戶網頁專案的視覺設計與切版實作，成功交付超過 10+ 個專案。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 聯絡我 (Contact) -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">保持聯繫</h2>
+            <div class="w-16 h-1 bg-indigo-600 mx-auto mb-8 rounded"></div>
+            <p class="text-gray-600 mb-12">有合作想法或問題嗎？非常歡迎透過以下方式聯繫我！</p>
+
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-12">
+                <a href="mailto:your.email@example.com" class="flex items-center gap-3 px-6 py-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition shadow-sm w-full sm:w-auto justify-center">
+                    <i class="fa-regular fa-envelope text-indigo-600 text-xl"></i>
+                    <span class="font-medium">your.email@example.com</span>
+                </a>
+                <a href="#" target="_blank" class="flex items-center gap-3 px-6 py-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition shadow-sm w-full sm:w-auto justify-center">
+                    <i class="fa-brands fa-linkedin text-indigo-600 text-xl"></i>
+                    <span class="font-medium">LinkedIn 個人檔案</span>
+                </a>
+                <a href="#" target="_blank" class="flex items-center gap-3 px-6 py-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition shadow-sm w-full sm:w-auto justify-center">
+                    <i class="fa-brands fa-github text-indigo-600 text-xl"></i>
+                    <span class="font-medium">GitHub 頁面</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 (Footer) -->
+    <footer class="py-8 bg-gray-900 text-gray-400 text-center text-sm border-t border-gray-800">
+        <p>© 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
